@@ -1,0 +1,3574 @@
+{
+  "workloads": {
+    "tdx_hillslope": {
+      "status": "passed",
+      "workload": "tdx_hillslope",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0018665422685444355,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 0.7403330849483609,
+      "stages_s": {
+        "select_nearby_rivers": 0.17899420903995633,
+        "snap": 0.012599583249539137,
+        "delineate": 0.520756000187248,
+        "select_watershed_rivers": 0.013326374813914299,
+        "qgis_export": 0.012790375389158726
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 23600318
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 50957996
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 2534243
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 25,
+      "rivers_count": 25,
+      "nodes_count": 0,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 1224704,
+        "source_arrow_rows": 3,
+        "source_arrow_payload_bytes": 504632,
+        "source_arrow_kinds": {
+          "features": 2,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 77092557
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.4e-05,
+          "cumtime_s": 0.738852
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 2.6e-05,
+          "cumtime_s": 0.738531
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.520754
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.520747
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 1.7e-05,
+          "cumtime_s": 0.520342
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 3.9e-05,
+          "cumtime_s": 0.47651
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 3.3e-05,
+          "cumtime_s": 0.440735
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.00051,
+          "cumtime_s": 0.348468
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.18513,
+          "cumtime_s": 0.317828
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 8,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.284729
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 7.3e-05,
+          "cumtime_s": 0.28472
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 2,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.284092
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.240105,
+          "cumtime_s": 0.284033
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.000134,
+          "cumtime_s": 0.192298
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.4e-05,
+          "cumtime_s": 0.178993
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.any>",
+          "ncalls": 49578,
+          "tottime_s": 0.01394,
+          "cumtime_s": 0.134239
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 60,
+          "func": "<genexpr>",
+          "ncalls": 225365,
+          "tottime_s": 0.106069,
+          "cumtime_s": 0.118039
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 55,
+          "tottime_s": 3.9e-05,
+          "cumtime_s": 0.052976
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 55,
+          "tottime_s": 9.1e-05,
+          "cumtime_s": 0.052937
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 65,
+          "tottime_s": 0.00797,
+          "cumtime_s": 0.052915
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 55,
+          "tottime_s": 1.9e-05,
+          "cumtime_s": 0.052788
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 55,
+          "tottime_s": 0.000562,
+          "cumtime_s": 0.052769
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 17,
+          "tottime_s": 0.033959,
+          "cumtime_s": 0.041163
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 65,
+          "tottime_s": 0.00014,
+          "cumtime_s": 0.040807
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/decorators.py",
+          "line": 182,
+          "func": "wrapper",
+          "ncalls": 365,
+          "tottime_s": 0.000109,
+          "cumtime_s": 0.032841
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 220,
+          "func": "merge",
+          "ncalls": 1,
+          "tottime_s": 6e-06,
+          "cumtime_s": 0.031617
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 32,
+          "func": "union_subbasins",
+          "ncalls": 1,
+          "tottime_s": 1e-06,
+          "cumtime_s": 0.03161
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 28,
+          "func": "_union_group",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.031609
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/set_operations.py",
+          "line": 456,
+          "func": "union_all",
+          "ncalls": 1,
+          "tottime_s": 0.031262,
+          "cumtime_s": 0.031265
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 451,
+          "func": "_snap_point",
+          "ncalls": 2,
+          "tottime_s": 0.002016,
+          "cumtime_s": 0.02427
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method _hashlib.openssl_sha256>",
+          "ncalls": 113,
+          "tottime_s": 0.023327,
+          "cumtime_s": 0.023327
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 395,
+          "func": "_closest_on_segment",
+          "ncalls": 682,
+          "tottime_s": 0.005718,
+          "cumtime_s": 0.020479
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 264,
+          "func": "subbasins",
+          "ncalls": 1,
+          "tottime_s": 1.3e-05,
+          "cumtime_s": 0.016037
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 1,
+          "tottime_s": 3.3e-05,
+          "cumtime_s": 0.016019
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 371,
+          "func": "relationships",
+          "ncalls": 12,
+          "tottime_s": 0.000302,
+          "cumtime_s": 0.015833
+        }
+      ],
+      "peak_rss_bytes": 1134116864,
+      "peak_rss_mib": 1081.58,
+      "cache_disk": {
+        "db_count": 1,
+        "main_db_bytes": 72871936,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 72871936
+      }
+    },
+    "tdx_alpine_medium": {
+      "status": "passed",
+      "workload": "tdx_alpine_medium",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0018938751891255379,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 0.9828334590420127,
+      "stages_s": {
+        "select_nearby_rivers": 0.17932983301579952,
+        "snap": 0.017617791891098022,
+        "delineate": 0.7147086667828262,
+        "select_watershed_rivers": 0.045835542026907206,
+        "qgis_export": 0.023447750136256218
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 23334489
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 54565810
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 8070629
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 123,
+      "rivers_count": 123,
+      "nodes_count": 0,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 5296128,
+        "source_arrow_rows": 3,
+        "source_arrow_payload_bytes": 2426960,
+        "source_arrow_kinds": {
+          "features": 2,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 85970928
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.4e-05,
+          "cumtime_s": 0.981328
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 3.9e-05,
+          "cumtime_s": 0.98101
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.714707
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 1.1e-05,
+          "cumtime_s": 0.7147
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 2.2e-05,
+          "cumtime_s": 0.714191
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 4.7e-05,
+          "cumtime_s": 0.478882
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 3.7e-05,
+          "cumtime_s": 0.461192
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.000795,
+          "cumtime_s": 0.369394
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.177356,
+          "cumtime_s": 0.309988
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 8,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.281182
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 7.3e-05,
+          "cumtime_s": 0.281171
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 2,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.280541
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.239971,
+          "cumtime_s": 0.27945
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.000337,
+          "cumtime_s": 0.225127
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/decorators.py",
+          "line": 182,
+          "func": "wrapper",
+          "ncalls": 720,
+          "tottime_s": 0.000331,
+          "cumtime_s": 0.218836
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 220,
+          "func": "merge",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.218188
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 32,
+          "func": "union_subbasins",
+          "ncalls": 1,
+          "tottime_s": 2e-06,
+          "cumtime_s": 0.218177
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 28,
+          "func": "_union_group",
+          "ncalls": 1,
+          "tottime_s": 0.000102,
+          "cumtime_s": 0.218175
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/set_operations.py",
+          "line": 456,
+          "func": "union_all",
+          "ncalls": 1,
+          "tottime_s": 0.216419,
+          "cumtime_s": 0.216426
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.3e-05,
+          "cumtime_s": 0.179329
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.any>",
+          "ncalls": 49743,
+          "tottime_s": 0.014091,
+          "cumtime_s": 0.134804
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 60,
+          "func": "<genexpr>",
+          "ncalls": 225365,
+          "tottime_s": 0.105796,
+          "cumtime_s": 0.117853
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 27,
+          "tottime_s": 0.063053,
+          "cumtime_s": 0.075468
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 89,
+          "tottime_s": 5.5e-05,
+          "cumtime_s": 0.056454
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 89,
+          "tottime_s": 0.000134,
+          "cumtime_s": 0.0564
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 89,
+          "tottime_s": 2.8e-05,
+          "cumtime_s": 0.056182
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 89,
+          "tottime_s": 0.000915,
+          "cumtime_s": 0.056154
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 99,
+          "tottime_s": 0.005718,
+          "cumtime_s": 0.055943
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 157,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 2.2e-05,
+          "cumtime_s": 0.045834
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 99,
+          "tottime_s": 0.000198,
+          "cumtime_s": 0.044739
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 451,
+          "func": "_snap_point",
+          "ncalls": 2,
+          "tottime_s": 0.003533,
+          "cumtime_s": 0.034094
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 395,
+          "func": "_closest_on_segment",
+          "ncalls": 902,
+          "tottime_s": 0.00767,
+          "cumtime_s": 0.027061
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method _hashlib.openssl_sha256>",
+          "ncalls": 156,
+          "tottime_s": 0.025505,
+          "cumtime_s": 0.025505
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 264,
+          "func": "subbasins",
+          "ncalls": 1,
+          "tottime_s": 3e-05,
+          "cumtime_s": 0.024183
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 1,
+          "tottime_s": 5.5e-05,
+          "cumtime_s": 0.024136
+        }
+      ],
+      "peak_rss_bytes": 1185136640,
+      "peak_rss_mib": 1130.23,
+      "cache_disk": {
+        "db_count": 1,
+        "main_db_bytes": 82161664,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 82161664
+      }
+    },
+    "tdx_mainstem_large": {
+      "status": "passed",
+      "workload": "tdx_mainstem_large",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0020017502829432487,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 12.567668999079615,
+      "stages_s": {
+        "select_nearby_rivers": 0.19382837507873774,
+        "snap": 0.008286957629024982,
+        "delineate": 11.582191083114594,
+        "select_watershed_rivers": 0.2668853746727109,
+        "qgis_export": 0.5144754583016038
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 25964837
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 95005623
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 24244726
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 4026,
+      "rivers_count": 4028,
+      "nodes_count": 0,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 184131584,
+        "source_arrow_rows": 13,
+        "source_arrow_payload_bytes": 88448808,
+        "source_arrow_kinds": {
+          "features": 12,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 145215186
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 12.566146
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 0.000919,
+          "cumtime_s": 12.56575
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 0.000522,
+          "cumtime_s": 11.582189
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 1.8e-05,
+          "cumtime_s": 11.581667
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 2.6e-05,
+          "cumtime_s": 11.581076
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 220,
+          "func": "merge",
+          "ncalls": 1,
+          "tottime_s": 1e-05,
+          "cumtime_s": 10.841385
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 32,
+          "func": "union_subbasins",
+          "ncalls": 1,
+          "tottime_s": 2e-06,
+          "cumtime_s": 10.841372
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 28,
+          "func": "_union_group",
+          "ncalls": 1,
+          "tottime_s": 0.006637,
+          "cumtime_s": 10.841369
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/decorators.py",
+          "line": 182,
+          "func": "wrapper",
+          "ncalls": 244,
+          "tottime_s": 0.002387,
+          "cumtime_s": 10.781868
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/set_operations.py",
+          "line": 456,
+          "func": "union_all",
+          "ncalls": 1,
+          "tottime_s": 10.776228,
+          "cumtime_s": 10.776436
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 7.3e-05,
+          "cumtime_s": 0.732233
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 4.8e-05,
+          "cumtime_s": 0.570606
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 0.001834,
+          "cumtime_s": 0.513576
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.001415,
+          "cumtime_s": 0.477038
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.008387,
+          "cumtime_s": 0.460506
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 459,
+          "func": "write",
+          "ncalls": 1,
+          "tottime_s": 0.034003,
+          "cumtime_s": 0.440388
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.186081,
+          "cumtime_s": 0.324321
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 66,
+          "tottime_s": 0.260399,
+          "cumtime_s": 0.316348
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 8,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.286215
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 7.5e-05,
+          "cumtime_s": 0.286204
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 2,
+          "tottime_s": 8e-06,
+          "cumtime_s": 0.285521
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.243514,
+          "cumtime_s": 0.285463
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 157,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 0.000189,
+          "cumtime_s": 0.266884
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 264,
+          "func": "subbasins",
+          "ncalls": 1,
+          "tottime_s": 0.000889,
+          "cumtime_s": 0.196305
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 1,
+          "tottime_s": 0.001021,
+          "cumtime_s": 0.194883
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 0.193827
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 292,
+          "func": "_selected_records",
+          "ncalls": 1,
+          "tottime_s": 0.000659,
+          "cumtime_s": 0.187464
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<method 'execute' of 'sqlite3.Connection' objects>",
+          "ncalls": 201,
+          "tottime_s": 0.161304,
+          "cumtime_s": 0.161304
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 127,
+          "func": "_arrow",
+          "ncalls": 3,
+          "tottime_s": 0.000344,
+          "cumtime_s": 0.148055
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<method 'executemany' of 'sqlite3.Connection' objects>",
+          "ncalls": 7,
+          "tottime_s": 0.145467,
+          "cumtime_s": 0.145467
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.any>",
+          "ncalls": 50627,
+          "tottime_s": 0.015827,
+          "cumtime_s": 0.145278
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 106,
+          "func": "write",
+          "ncalls": 619,
+          "tottime_s": 0.000408,
+          "cumtime_s": 0.140673
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 117,
+          "func": "flush",
+          "ncalls": 13,
+          "tottime_s": 3.5e-05,
+          "cumtime_s": 0.136971
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 60,
+          "func": "<genexpr>",
+          "ncalls": 225365,
+          "tottime_s": 0.110393,
+          "cumtime_s": 0.12274
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 144,
+          "tottime_s": 0.0001,
+          "cumtime_s": 0.104381
+        }
+      ],
+      "peak_rss_bytes": 2342354944,
+      "peak_rss_mib": 2233.84,
+      "cache_disk": {
+        "db_count": 1,
+        "main_db_bytes": 139173888,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 139173888
+      }
+    },
+    "grit_vec_small": {
+      "status": "passed",
+      "workload": "grit_vec_small",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0025722081772983074,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 0.289230918046087,
+      "stages_s": {
+        "select_nearby_rivers": 0.12506929226219654,
+        "snap": 0.0014420002698898315,
+        "delineate": 0.13479179237037897,
+        "select_watershed_rivers": 0.012520458083599806,
+        "qgis_export": 0.01283516688272357
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 27611828
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 22133676
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 3519129
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 25,
+      "rivers_count": 25,
+      "nodes_count": 26,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 315392,
+        "source_arrow_rows": 5,
+        "source_arrow_payload_bytes": 95760,
+        "source_arrow_kinds": {
+          "features": 2,
+          "node_relationships": 1,
+          "nodes": 1,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 53264633
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.3e-05,
+          "cumtime_s": 0.287026
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 2.5e-05,
+          "cumtime_s": 0.286724
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 4.3e-05,
+          "cumtime_s": 0.186944
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.000119,
+          "cumtime_s": 0.137557
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 6e-06,
+          "cumtime_s": 0.13479
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 8e-06,
+          "cumtime_s": 0.134784
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 1.7e-05,
+          "cumtime_s": 0.134491
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 3.4e-05,
+          "cumtime_s": 0.130926
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.8e-05,
+          "cumtime_s": 0.125068
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 11,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.109793
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 9.9e-05,
+          "cumtime_s": 0.10978
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 3,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.108853
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.092378,
+          "cumtime_s": 0.108751
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.000631,
+          "cumtime_s": 0.101093
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.039428,
+          "cumtime_s": 0.068887
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 41,
+          "tottime_s": 0.030789,
+          "cumtime_s": 0.044038
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 298,
+          "func": "_build_river_network",
+          "ncalls": 2,
+          "tottime_s": 4.5e-05,
+          "cumtime_s": 0.040481
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.any>",
+          "ncalls": 19444,
+          "tottime_s": 0.005834,
+          "cumtime_s": 0.037063
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 127,
+          "tottime_s": 0.003281,
+          "cumtime_s": 0.036017
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 111,
+          "tottime_s": 6.3e-05,
+          "cumtime_s": 0.035579
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 111,
+          "tottime_s": 0.000157,
+          "cumtime_s": 0.035516
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 111,
+          "tottime_s": 3.6e-05,
+          "cumtime_s": 0.035255
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 111,
+          "tottime_s": 0.000379,
+          "cumtime_s": 0.035219
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 371,
+          "func": "relationships",
+          "ncalls": 28,
+          "tottime_s": 0.000537,
+          "cumtime_s": 0.03174
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 276,
+          "func": "nodes",
+          "ncalls": 2,
+          "tottime_s": 1.1e-05,
+          "cumtime_s": 0.031304
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 144,
+          "func": "records",
+          "ncalls": 2,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.031286
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 127,
+          "tottime_s": 0.000217,
+          "cumtime_s": 0.027219
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 56,
+          "func": "__init__",
+          "ncalls": 5,
+          "tottime_s": 0.009229,
+          "cumtime_s": 0.027088
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 60,
+          "func": "<genexpr>",
+          "ncalls": 49560,
+          "tottime_s": 0.023491,
+          "cumtime_s": 0.026158
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 3,
+          "tottime_s": 0.000101,
+          "cumtime_s": 0.02378
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 205,
+          "func": "relationships",
+          "ncalls": 4,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.020281
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 292,
+          "func": "_selected_records",
+          "ncalls": 3,
+          "tottime_s": 8.9e-05,
+          "cumtime_s": 0.017678
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 264,
+          "func": "subbasins",
+          "ncalls": 1,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.016628
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method _hashlib.openssl_sha256>",
+          "ncalls": 174,
+          "tottime_s": 0.016254,
+          "cumtime_s": 0.016254
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 2.9e-05,
+          "cumtime_s": 0.012824
+        }
+      ],
+      "peak_rss_bytes": 533708800,
+      "peak_rss_mib": 508.98,
+      "cache_disk": {
+        "db_count": 1,
+        "main_db_bytes": 45850624,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 45850624
+      }
+    },
+    "grit_vec_medium": {
+      "status": "passed",
+      "workload": "grit_vec_medium",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0028109997510910034,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 0.8112589591182768,
+      "stages_s": {
+        "select_nearby_rivers": 0.13626612536609173,
+        "snap": 0.002730417065322399,
+        "delineate": 0.371801916975528,
+        "select_watershed_rivers": 0.16153587494045496,
+        "qgis_export": 0.13611362501978874
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 30105312
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 33283994
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 27956447
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 424,
+      "rivers_count": 4818,
+      "nodes_count": 4809,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 15200256,
+        "source_arrow_rows": 5,
+        "source_arrow_payload_bytes": 7897120,
+        "source_arrow_kinds": {
+          "features": 2,
+          "node_relationships": 1,
+          "nodes": 1,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 91345753
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 0.808959
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 0.000127,
+          "cumtime_s": 0.808528
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.3718
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 1.1e-05,
+          "cumtime_s": 0.371793
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 2.5e-05,
+          "cumtime_s": 0.371377
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.008854,
+          "cumtime_s": 0.297588
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 6.9e-05,
+          "cumtime_s": 0.235667
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 220,
+          "func": "merge",
+          "ncalls": 1,
+          "tottime_s": 1.1e-05,
+          "cumtime_s": 0.195759
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 32,
+          "func": "union_subbasins",
+          "ncalls": 1,
+          "tottime_s": 2e-06,
+          "cumtime_s": 0.195747
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 28,
+          "func": "_union_group",
+          "ncalls": 1,
+          "tottime_s": 0.000233,
+          "cumtime_s": 0.195744
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/decorators.py",
+          "line": 182,
+          "func": "wrapper",
+          "ncalls": 182,
+          "tottime_s": 0.000148,
+          "cumtime_s": 0.193023
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/set_operations.py",
+          "line": 456,
+          "func": "union_all",
+          "ncalls": 1,
+          "tottime_s": 0.191915,
+          "cumtime_s": 0.191938
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 5.1e-05,
+          "cumtime_s": 0.173306
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 157,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 0.000195,
+          "cumtime_s": 0.161535
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.001285,
+          "cumtime_s": 0.144395
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.7e-05,
+          "cumtime_s": 0.136265
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 0.002506,
+          "cumtime_s": 0.136005
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 11,
+          "tottime_s": 1.4e-05,
+          "cumtime_s": 0.116059
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.000101,
+          "cumtime_s": 0.116045
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 3,
+          "tottime_s": 1.1e-05,
+          "cumtime_s": 0.114905
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.097195,
+          "cumtime_s": 0.114788
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 459,
+          "func": "write",
+          "ncalls": 1,
+          "tottime_s": 0.034065,
+          "cumtime_s": 0.10621
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 53,
+          "tottime_s": 0.067185,
+          "cumtime_s": 0.099854
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 298,
+          "func": "_build_river_network",
+          "ncalls": 2,
+          "tottime_s": 0.001698,
+          "cumtime_s": 0.074782
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.042376,
+          "cumtime_s": 0.074445
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 164,
+          "tottime_s": 0.000116,
+          "cumtime_s": 0.067924
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 164,
+          "tottime_s": 0.000277,
+          "cumtime_s": 0.067808
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 180,
+          "tottime_s": 0.005779,
+          "cumtime_s": 0.067548
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 164,
+          "tottime_s": 6e-05,
+          "cumtime_s": 0.067351
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 164,
+          "tottime_s": 0.001017,
+          "cumtime_s": 0.06729
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 371,
+          "func": "relationships",
+          "ncalls": 57,
+          "tottime_s": 0.001527,
+          "cumtime_s": 0.065919
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 3,
+          "tottime_s": 0.00172,
+          "cumtime_s": 0.063634
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 180,
+          "tottime_s": 0.000383,
+          "cumtime_s": 0.053068
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 276,
+          "func": "nodes",
+          "ncalls": 2,
+          "tottime_s": 0.000569,
+          "cumtime_s": 0.050521
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 292,
+          "func": "_selected_records",
+          "ncalls": 3,
+          "tottime_s": 0.000448,
+          "cumtime_s": 0.049605
+        }
+      ],
+      "peak_rss_bytes": 656572416,
+      "peak_rss_mib": 626.16,
+      "cache_disk": {
+        "db_count": 1,
+        "main_db_bytes": 83156992,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 83156992
+      }
+    },
+    "grit_vec_large": {
+      "status": "passed",
+      "workload": "grit_vec_large",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.002836833707988262,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 1.465454542543739,
+      "stages_s": {
+        "select_nearby_rivers": 0.13542874995619059,
+        "snap": 0.0028860829770565033,
+        "delineate": 0.9580234591849148,
+        "select_watershed_rivers": 0.16009266674518585,
+        "qgis_export": 0.20618674997240305
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 30105312
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 38507882
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 27956447
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 4816,
+      "rivers_count": 4818,
+      "nodes_count": 4809,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 28278784,
+        "source_arrow_rows": 6,
+        "source_arrow_payload_bytes": 13707456,
+        "source_arrow_kinds": {
+          "features": 3,
+          "node_relationships": 1,
+          "nodes": 1,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 96569641
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.8e-05,
+          "cumtime_s": 1.463145
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 0.00035,
+          "cumtime_s": 1.462706
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.958022
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 1.7e-05,
+          "cumtime_s": 0.958012
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 3e-05,
+          "cumtime_s": 0.957587
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 220,
+          "func": "merge",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.645458
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 32,
+          "func": "union_subbasins",
+          "ncalls": 1,
+          "tottime_s": 2e-06,
+          "cumtime_s": 0.645447
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 28,
+          "func": "_union_group",
+          "ncalls": 1,
+          "tottime_s": 0.001524,
+          "cumtime_s": 0.645444
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/decorators.py",
+          "line": 182,
+          "func": "wrapper",
+          "ncalls": 182,
+          "tottime_s": 0.000968,
+          "cumtime_s": 0.621415
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/set_operations.py",
+          "line": 456,
+          "func": "union_all",
+          "ncalls": 1,
+          "tottime_s": 0.619281,
+          "cumtime_s": 0.619513
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 6.1e-05,
+          "cumtime_s": 0.309919
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.00862,
+          "cumtime_s": 0.295306
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 5.5e-05,
+          "cumtime_s": 0.229237
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 0.002315,
+          "cumtime_s": 0.205861
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 371,
+          "func": "relationships",
+          "ncalls": 426,
+          "tottime_s": 0.007518,
+          "cumtime_s": 0.180098
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 157,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 0.00019,
+          "cumtime_s": 0.160085
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 459,
+          "func": "write",
+          "ncalls": 1,
+          "tottime_s": 0.045457,
+          "cumtime_s": 0.158031
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 153,
+          "func": "read",
+          "ncalls": 429,
+          "tottime_s": 0.019689,
+          "cumtime_s": 0.151035
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 236,
+          "func": "traverse",
+          "ncalls": 1,
+          "tottime_s": 1.7e-05,
+          "cumtime_s": 0.142927
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 419,
+          "func": "traverse",
+          "ncalls": 1,
+          "tottime_s": 0.006369,
+          "cumtime_s": 0.14291
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.00115,
+          "cumtime_s": 0.138668
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.7e-05,
+          "cumtime_s": 0.135428
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 11,
+          "tottime_s": 1.3e-05,
+          "cumtime_s": 0.114676
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.000102,
+          "cumtime_s": 0.114662
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 3,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.113613
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.097146,
+          "cumtime_s": 0.113489
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 55,
+          "tottime_s": 0.071355,
+          "cumtime_s": 0.100364
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_selection.py",
+          "line": 137,
+          "func": "take_rows",
+          "ncalls": 2556,
+          "tottime_s": 0.031725,
+          "cumtime_s": 0.088075
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 3,
+          "tottime_s": 0.002353,
+          "cumtime_s": 0.079617
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.041992,
+          "cumtime_s": 0.074434
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 298,
+          "func": "_build_river_network",
+          "ncalls": 2,
+          "tottime_s": 0.001723,
+          "cumtime_s": 0.073731
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 200,
+          "tottime_s": 0.000129,
+          "cumtime_s": 0.067413
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 216,
+          "tottime_s": 0.004949,
+          "cumtime_s": 0.067404
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 200,
+          "tottime_s": 0.000315,
+          "cumtime_s": 0.067283
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 200,
+          "tottime_s": 7.2e-05,
+          "cumtime_s": 0.06676
+        }
+      ],
+      "peak_rss_bytes": 701317120,
+      "peak_rss_mib": 668.83,
+      "cache_disk": {
+        "db_count": 1,
+        "main_db_bytes": 90214400,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 90214400
+      }
+    },
+    "grit_ref_small": {
+      "status": "passed",
+      "workload": "grit_ref_small",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0025915419682860374,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 0.3946747067384422,
+      "stages_s": {
+        "select_nearby_rivers": 0.12354575004428625,
+        "snap": 0.0014467909932136536,
+        "delineate": 0.18796129059046507,
+        "select_watershed_rivers": 0.012775250244885683,
+        "qgis_export": 0.06635408289730549
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 27611828
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 23527040
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 3519129
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 3,
+      "rivers_count": 25,
+      "nodes_count": 26,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 307200,
+        "source_arrow_rows": 5,
+        "source_arrow_payload_bytes": 60032,
+        "source_arrow_kinds": {
+          "features": 2,
+          "node_relationships": 1,
+          "nodes": 1,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 54657997
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.4e-05,
+          "cumtime_s": 0.392476
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 2e-05,
+          "cumtime_s": 0.392146
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.18796
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.187953
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 1.8e-05,
+          "cumtime_s": 0.187659
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 4.3e-05,
+          "cumtime_s": 0.185749
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.000124,
+          "cumtime_s": 0.136293
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.7e-05,
+          "cumtime_s": 0.123545
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 3.1e-05,
+          "cumtime_s": 0.12242
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 11,
+          "tottime_s": 1.1e-05,
+          "cumtime_s": 0.108646
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 9.2e-05,
+          "cumtime_s": 0.108634
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 3,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.107718
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.091333,
+          "cumtime_s": 0.107612
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.000663,
+          "cumtime_s": 0.100456
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.038474,
+          "cumtime_s": 0.067203
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 7e-05,
+          "cumtime_s": 0.066347
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 459,
+          "func": "write",
+          "ncalls": 1,
+          "tottime_s": 0.051135,
+          "cumtime_s": 0.065948
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 490,
+          "func": "refine",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.0642
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 341,
+          "func": "_refine",
+          "ncalls": 1,
+          "tottime_s": 8.6e-05,
+          "cumtime_s": 0.06419
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 298,
+          "func": "_build_river_network",
+          "ncalls": 2,
+          "tottime_s": 4.4e-05,
+          "cumtime_s": 0.040157
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 40,
+          "tottime_s": 0.026912,
+          "cumtime_s": 0.039495
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 185,
+          "tottime_s": 0.003169,
+          "cumtime_s": 0.038635
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 165,
+          "tottime_s": 8.2e-05,
+          "cumtime_s": 0.038149
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 165,
+          "tottime_s": 0.000207,
+          "cumtime_s": 0.038066
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 165,
+          "tottime_s": 4.8e-05,
+          "cumtime_s": 0.037722
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 165,
+          "tottime_s": 0.000428,
+          "cumtime_s": 0.037674
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.any>",
+          "ncalls": 19466,
+          "tottime_s": 0.005774,
+          "cumtime_s": 0.03614
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 276,
+          "func": "nodes",
+          "ncalls": 2,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.030706
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 144,
+          "func": "records",
+          "ncalls": 2,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.030686
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 371,
+          "func": "relationships",
+          "ncalls": 6,
+          "tottime_s": 0.000392,
+          "cumtime_s": 0.029298
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 185,
+          "tottime_s": 0.000285,
+          "cumtime_s": 0.029147
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 56,
+          "func": "__init__",
+          "ncalls": 5,
+          "tottime_s": 0.009383,
+          "cumtime_s": 0.027361
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 60,
+          "func": "<genexpr>",
+          "ncalls": 49560,
+          "tottime_s": 0.022885,
+          "cumtime_s": 0.025477
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 205,
+          "func": "relationships",
+          "ncalls": 4,
+          "tottime_s": 8e-06,
+          "cumtime_s": 0.020588
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rasters.py",
+          "line": 518,
+          "func": "read",
+          "ncalls": 1,
+          "tottime_s": 0.014939,
+          "cumtime_s": 0.018585
+        }
+      ],
+      "peak_rss_bytes": 570507264,
+      "peak_rss_mib": 544.08,
+      "cache_disk": {
+        "db_count": 2,
+        "main_db_bytes": 46424064,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 46424064
+      }
+    },
+    "grit_ref_medium": {
+      "status": "passed",
+      "workload": "grit_ref_medium",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0026479577645659447,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 1.0579762496054173,
+      "stages_s": {
+        "select_nearby_rivers": 0.0,
+        "snap": 0.0,
+        "delineate": 0.31549112498760223,
+        "select_watershed_rivers": 0.07721462519839406,
+        "qgis_export": 0.662622541654855
+      },
+      "stage_stats": {
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 37446775
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 11810055
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 1,
+      "rivers_count": 0,
+      "nodes_count": 0,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 126976,
+        "source_arrow_rows": 2,
+        "source_arrow_payload_bytes": 13624,
+        "source_arrow_kinds": {
+          "features": 1,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 49256830
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1e-05,
+          "cumtime_s": 1.055689
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 3,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 1.055373
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 0.000265,
+          "cumtime_s": 0.662616
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 459,
+          "func": "write",
+          "ncalls": 1,
+          "tottime_s": 0.645448,
+          "cumtime_s": 0.662211
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 3e-06,
+          "cumtime_s": 0.31549
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.315487
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 1.9e-05,
+          "cumtime_s": 0.315478
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 490,
+          "func": "refine",
+          "ncalls": 1,
+          "tottime_s": 3.8e-05,
+          "cumtime_s": 0.180331
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 341,
+          "func": "_refine",
+          "ncalls": 1,
+          "tottime_s": 0.000202,
+          "cumtime_s": 0.180292
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 2,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 0.172347
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 3.6e-05,
+          "cumtime_s": 0.135126
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rasters.py",
+          "line": 518,
+          "func": "read",
+          "ncalls": 1,
+          "tottime_s": 0.086706,
+          "cumtime_s": 0.105908
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 2,
+          "tottime_s": 0.000356,
+          "cumtime_s": 0.086505
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 6,
+          "tottime_s": 8e-06,
+          "cumtime_s": 0.085829
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 7.9e-05,
+          "cumtime_s": 0.08582
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 2,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.085051
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.072013,
+          "cumtime_s": 0.084979
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 157,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.077213
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 1,
+          "tottime_s": 1.3e-05,
+          "cumtime_s": 0.077206
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.040119,
+          "cumtime_s": 0.069592
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 212,
+          "tottime_s": 0.003274,
+          "cumtime_s": 0.035585
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 198,
+          "tottime_s": 9e-05,
+          "cumtime_s": 0.035317
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 198,
+          "tottime_s": 0.000231,
+          "cumtime_s": 0.035227
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 198,
+          "tottime_s": 5.2e-05,
+          "cumtime_s": 0.034842
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 198,
+          "tottime_s": 0.000312,
+          "cumtime_s": 0.03479
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.any>",
+          "ncalls": 16423,
+          "tottime_s": 0.005032,
+          "cumtime_s": 0.034316
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/rasterio/features.py",
+          "line": 93,
+          "func": "shapes",
+          "ncalls": 7,
+          "tottime_s": 0.031977,
+          "cumtime_s": 0.032227
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 21,
+          "tottime_s": 0.02108,
+          "cumtime_s": 0.031327
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 212,
+          "tottime_s": 0.000308,
+          "cumtime_s": 0.026705
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 60,
+          "func": "<genexpr>",
+          "ncalls": 49560,
+          "tottime_s": 0.023199,
+          "cumtime_s": 0.026062
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 2,
+          "tottime_s": 4.2e-05,
+          "cumtime_s": 0.020316
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 264,
+          "func": "subbasins",
+          "ncalls": 1,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 0.0202
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 371,
+          "func": "relationships",
+          "ncalls": 11,
+          "tottime_s": 0.00027,
+          "cumtime_s": 0.019171
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 56,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.006084,
+          "cumtime_s": 0.017964
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 292,
+          "func": "_selected_records",
+          "ncalls": 1,
+          "tottime_s": 5.2e-05,
+          "cumtime_s": 0.017777
+        }
+      ],
+      "peak_rss_bytes": 713129984,
+      "peak_rss_mib": 680.09,
+      "cache_disk": {
+        "db_count": 2,
+        "main_db_bytes": 44675072,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 44675072
+      }
+    },
+    "grit_ref_large": {
+      "status": "passed",
+      "workload": "grit_ref_large",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.0027414578944444656,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 11.4178960416466,
+      "stages_s": {
+        "select_nearby_rivers": 0.12786191701889038,
+        "snap": 0.0006899996660649776,
+        "delineate": 3.0497629581950605,
+        "select_watershed_rivers": 0.16192495916038752,
+        "qgis_export": 8.074914749711752
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 26822624
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 125103823
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 31239135
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 424,
+      "rivers_count": 4816,
+      "nodes_count": 4807,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 16592896,
+        "source_arrow_rows": 5,
+        "source_arrow_payload_bytes": 7894976,
+        "source_arrow_kinds": {
+          "features": 2,
+          "node_relationships": 1,
+          "nodes": 1,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 183165582
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 11.415712
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 0.000276,
+          "cumtime_s": 11.415241
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 0.004502,
+          "cumtime_s": 8.074661
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 459,
+          "func": "write",
+          "ncalls": 1,
+          "tottime_s": 7.921553,
+          "cumtime_s": 8.043092
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 3.049761
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 3.049754
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 2.8e-05,
+          "cumtime_s": 3.049606
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 490,
+          "func": "refine",
+          "ncalls": 1,
+          "tottime_s": 0.000551,
+          "cumtime_s": 2.887144
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 341,
+          "func": "_refine",
+          "ncalls": 1,
+          "tottime_s": 0.005329,
+          "cumtime_s": 2.886592
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rasters.py",
+          "line": 518,
+          "func": "read",
+          "ncalls": 1,
+          "tottime_s": 0.76253,
+          "cumtime_s": 0.946523
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 268,
+          "func": "_trace",
+          "ncalls": 1,
+          "tottime_s": 0.888112,
+          "cumtime_s": 0.899139
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/decorators.py",
+          "line": 182,
+          "func": "wrapper",
+          "ncalls": 140,
+          "tottime_s": 0.000192,
+          "cumtime_s": 0.474107
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/rasterio/features.py",
+          "line": 93,
+          "func": "shapes",
+          "ncalls": 2,
+          "tottime_s": 0.438481,
+          "cumtime_s": 0.438785
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.008291,
+          "cumtime_s": 0.289567
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/geometry/base.py",
+          "line": 698,
+          "func": "intersection",
+          "ncalls": 76,
+          "tottime_s": 2.8e-05,
+          "cumtime_s": 0.285145
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<intersection_scalar>",
+          "ncalls": 76,
+          "tottime_s": 0.285112,
+          "cumtime_s": 0.285112
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 5.7e-05,
+          "cumtime_s": 0.22113
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 220,
+          "func": "merge",
+          "ncalls": 1,
+          "tottime_s": 9e-06,
+          "cumtime_s": 0.188625
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 32,
+          "func": "union_subbasins",
+          "ncalls": 1,
+          "tottime_s": 2e-06,
+          "cumtime_s": 0.188614
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 28,
+          "func": "_union_group",
+          "ncalls": 1,
+          "tottime_s": 0.00042,
+          "cumtime_s": 0.188612
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/set_operations.py",
+          "line": 456,
+          "func": "union_all",
+          "ncalls": 6,
+          "tottime_s": 0.184963,
+          "cumtime_s": 0.184994
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 4.6e-05,
+          "cumtime_s": 0.162088
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 157,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 0.000201,
+          "cumtime_s": 0.161923
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.00113,
+          "cumtime_s": 0.133494
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 802,
+          "tottime_s": 0.000358,
+          "cumtime_s": 0.131425
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 802,
+          "tottime_s": 0.00092,
+          "cumtime_s": 0.131067
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 822,
+          "tottime_s": 0.007175,
+          "cumtime_s": 0.129867
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 802,
+          "tottime_s": 0.000204,
+          "cumtime_s": 0.129512
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 802,
+          "tottime_s": 0.00102,
+          "cumtime_s": 0.129308
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.6e-05,
+          "cumtime_s": 0.127861
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 11,
+          "tottime_s": 1.3e-05,
+          "cumtime_s": 0.11163
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 9.6e-05,
+          "cumtime_s": 0.111615
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 3,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.110628
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 3,
+          "tottime_s": 0.094219,
+          "cumtime_s": 0.110514
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 822,
+          "tottime_s": 0.001223,
+          "cumtime_s": 0.101622
+        }
+      ],
+      "peak_rss_bytes": 2593259520,
+      "peak_rss_mib": 2473.12,
+      "cache_disk": {
+        "db_count": 2,
+        "main_db_bytes": 175960064,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 175960064
+      }
+    },
+    "merit_ref_small": {
+      "status": "passed",
+      "workload": "merit_ref_small",
+      "mode": "profile",
+      "package_version": "0.6.0rc1",
+      "open_s": 0.002455666195601225,
+      "open_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 0
+      },
+      "total_s": 0.2292302493005991,
+      "stages_s": {
+        "select_nearby_rivers": 0.028523792047053576,
+        "snap": 0.004694208037108183,
+        "delineate": 0.1327575002796948,
+        "select_watershed_rivers": 0.02063387492671609,
+        "qgis_export": 0.04016520781442523
+      },
+      "stage_stats": {
+        "select_nearby_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 3702021
+        },
+        "snap": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "delineate": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 11862082
+        },
+        "select_watershed_rivers": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 3024713
+        },
+        "qgis_export": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        }
+      },
+      "subbasins_count": 19,
+      "rivers_count": 19,
+      "nodes_count": 0,
+      "coverage_status": "complete",
+      "gpkg": {
+        "vectors_gpkg_bytes": 491520,
+        "source_arrow_rows": 3,
+        "source_arrow_payload_bytes": 160432,
+        "source_arrow_kinds": {
+          "features": 2,
+          "relationships": 1
+        }
+      },
+      "cumulative_stats": {
+        "requests": 0,
+        "transferred_bytes": 0,
+        "cache_hit_bytes": 18588816
+      },
+      "profile_top_cumtime": [
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 102,
+          "func": "run_single_workflow",
+          "ncalls": 1,
+          "tottime_s": 1.5e-05,
+          "cumtime_s": 0.227241
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 115,
+          "func": "timed",
+          "ncalls": 5,
+          "tottime_s": 3.4e-05,
+          "cumtime_s": 0.226858
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 143,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 7e-06,
+          "cumtime_s": 0.132755
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 362,
+          "func": "delineate",
+          "ncalls": 1,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.132748
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 462,
+          "func": "one",
+          "ncalls": 1,
+          "tottime_s": 2.5e-05,
+          "cumtime_s": 0.132532
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 173,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 4.3e-05,
+          "cumtime_s": 0.072498
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/operations.py",
+          "line": 138,
+          "func": "_select",
+          "ncalls": 1,
+          "tottime_s": 5.5e-05,
+          "cumtime_s": 0.065893
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 316,
+          "func": "candidates",
+          "ncalls": 3,
+          "tottime_s": 0.000642,
+          "cumtime_s": 0.063811
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 490,
+          "func": "refine",
+          "ncalls": 1,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.062796
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 341,
+          "func": "_refine",
+          "ncalls": 1,
+          "tottime_s": 0.000147,
+          "cumtime_s": 0.062784
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 439,
+          "func": "read_row_group",
+          "ncalls": 20,
+          "tottime_s": 0.043229,
+          "cumtime_s": 0.050873
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rivers.py",
+          "line": 170,
+          "func": "select_rivers",
+          "ncalls": 2,
+          "tottime_s": 0.000122,
+          "cumtime_s": 0.04913
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 160,
+          "func": "do_export",
+          "ncalls": 1,
+          "tottime_s": 3.6e-05,
+          "cumtime_s": 0.040153
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/qgis.py",
+          "line": 459,
+          "func": "write",
+          "ncalls": 1,
+          "tottime_s": 0.021337,
+          "cumtime_s": 0.039477
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 129,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.3e-05,
+          "cumtime_s": 0.028522
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 131,
+          "func": "_reader",
+          "ncalls": 8,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.024721
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 200,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 8.7e-05,
+          "cumtime_s": 0.024708
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/spatial.py",
+          "line": 38,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.013789,
+          "cumtime_s": 0.024442
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 498,
+          "func": "parquet",
+          "ncalls": 2,
+          "tottime_s": 1e-05,
+          "cumtime_s": 0.023936
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/pyarrow/parquet/core.py",
+          "line": 314,
+          "func": "__init__",
+          "ncalls": 2,
+          "tottime_s": 0.01997,
+          "cumtime_s": 0.023877
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/planning/experimentation/v0-6-0rc1-benchmarks/worker.py",
+          "line": 157,
+          "func": "<lambda>",
+          "ncalls": 1,
+          "tottime_s": 1.2e-05,
+          "cumtime_s": 0.020632
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/shapely/decorators.py",
+          "line": 182,
+          "func": "wrapper",
+          "ncalls": 204,
+          "tottime_s": 9.5e-05,
+          "cumtime_s": 0.020408
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/fabric.py",
+          "line": 264,
+          "func": "subbasins",
+          "ncalls": 1,
+          "tottime_s": 1.4e-05,
+          "cumtime_s": 0.017851
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 245,
+          "func": "_addressed_records",
+          "ncalls": 1,
+          "tottime_s": 3.8e-05,
+          "cumtime_s": 0.017832
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 307,
+          "func": "_range",
+          "ncalls": 126,
+          "tottime_s": 0.001266,
+          "cumtime_s": 0.017339
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 95,
+          "func": "read",
+          "ncalls": 112,
+          "tottime_s": 7.1e-05,
+          "cumtime_s": 0.016945
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/spec.py",
+          "line": 2170,
+          "func": "read",
+          "ncalls": 112,
+          "tottime_s": 0.000171,
+          "cumtime_s": 0.016875
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/.venv/lib/python3.13/site-packages/fsspec/caching.py",
+          "line": 63,
+          "func": "_fetch",
+          "ncalls": 112,
+          "tottime_s": 3.7e-05,
+          "cumtime_s": 0.016594
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/storage.py",
+          "line": 113,
+          "func": "_fetch_range",
+          "ncalls": 112,
+          "tottime_s": 0.00027,
+          "cumtime_s": 0.016557
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/rasters.py",
+          "line": 518,
+          "func": "read",
+          "ncalls": 1,
+          "tottime_s": 0.012865,
+          "cumtime_s": 0.016284
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/vectors.py",
+          "line": 292,
+          "func": "_selected_records",
+          "ncalls": 1,
+          "tottime_s": 8.3e-05,
+          "cumtime_s": 0.016262
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "func": "<built-in method builtins.any>",
+          "ncalls": 4569,
+          "tottime_s": 0.001675,
+          "cumtime_s": 0.013038
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/cache.py",
+          "line": 39,
+          "func": "pieces",
+          "ncalls": 126,
+          "tottime_s": 0.000252,
+          "cumtime_s": 0.012278
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/refinement.py",
+          "line": 220,
+          "func": "merge",
+          "ncalls": 1,
+          "tottime_s": 8e-06,
+          "cumtime_s": 0.011075
+        },
+        {
+          "file": "/Users/nicolaslazaro/work/pourpoint/.worktrees/visions/effort-238-benchmark-report/src/pourpoint/_union.py",
+          "line": 32,
+          "func": "union_subbasins",
+          "ncalls": 1,
+          "tottime_s": 2e-06,
+          "cumtime_s": 0.011066
+        }
+      ],
+      "peak_rss_bytes": 304824320,
+      "peak_rss_mib": 290.7,
+      "cache_disk": {
+        "db_count": 1,
+        "main_db_bytes": 15618048,
+        "wal_bytes": 0,
+        "shm_bytes": 0,
+        "other_bytes": 0,
+        "total_bytes": 15618048
+      }
+    }
+  }
+}
