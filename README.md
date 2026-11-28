@@ -29,12 +29,6 @@ to your project.
 uv add pourpoint
 ```
 
-To test the `0.6.0rc1` release candidate (matching the examples below):
-
-```bash
-uv add "pourpoint==0.6.0rc1"
-```
-
 ## Use with a coding agent
 
 Copy the prompt below into your coding agent after installing Pourpoint.
