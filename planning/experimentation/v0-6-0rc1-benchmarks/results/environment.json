@@ -1,0 +1,45 @@
+{
+  "revisions": {
+    "v0.5.0": "efed954b9f65e05ed975f4ef0c963df14fdedf1f",
+    "0.6.0rc1": "f2b28429d4855c084a1e731881bc98c2ddec4c04"
+  },
+  "packages": {
+    "v0.5.0": {
+      "pourpoint": "0.5.0",
+      "numpy": "2.5.3",
+      "pyarrow": "25.0.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0",
+      "rasterio": "1.5.2",
+      "obstore": "0.11.1",
+      "fsspec": "2026.9.0"
+    },
+    "0.6.0rc1": {
+      "pourpoint": "0.6.0rc1",
+      "numpy": "2.5.3",
+      "pyarrow": "25.0.1",
+      "shapely": "2.2.0",
+      "pyproj": "3.8.0",
+      "rasterio": "1.5.2",
+      "obstore": "0.11.1",
+      "fsspec": "2026.9.0"
+    }
+  },
+  "machine": {
+    "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.14 (main, Jul 23 2026, 14:48:16) [Clang 22.1.3 ]",
+    "cpu": "Apple M4 Max",
+    "cpu_count": 16,
+    "physical_ram_bytes": 68719476736,
+    "physical_ram_gib": 64.0,
+    "laptop_target_envelope_gib": 16,
+    "rss_native_unit": "bytes",
+    "rss_reported_unit": "bytes and MiB (1024^2)"
+  },
+  "verified_manifests": {
+    "tdx": "787ccdd094764c0a4d8724e4bb2cc9a06ca6c5a48996a3ae01da3b0866b16e8c",
+    "grit": "156c4c535e1cf60cbcae1742413ef17de045d8471157efd6ac5ef34a667175be",
+    "merit": "9d3d48af7fe6f1dbd9661621cba307d662e6a35eee65f7de3911a6c31edecb2d"
+  },
+  "workloads_sha256": "2a08720055d5adc771a0c0f5be89ecfb28fbc9024eadc3f1744c10edd5a667dd"
+}

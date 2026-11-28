@@ -1,0 +1,670 @@
+{
+  "workloads": [
+    {
+      "workload": "grit_ref_large",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 424,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": false,
+        "equals_exact_1e12": false,
+        "area_v050_deg2": 4.245661170311243,
+        "area_rc1_deg2": 4.2456611703121165,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 5.03765088788716e-11
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "row_counts_v050": {
+          "layer_0": 424,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 4816,
+          "layer_4": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 424,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 4816,
+          "layer_4": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 75644928,
+        "gpkg_bytes_rc1": 16592896
+      },
+      "outlet_cell_match": true,
+      "rasters": {
+        "shape": [
+          5896,
+          11543
+        ],
+        "direction_equal": true,
+        "direction_valid_equal": true,
+        "accumulation_equal": true,
+        "accumulation_valid_equal": true,
+        "mask_equal": true,
+        "geotiffs_v050": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ],
+        "geotiffs_rc1": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ]
+      },
+      "subbasin_ids_sha256": "d3378f6b8b9986bacfc0cf7c56ec61eeb734fdafd7d0cf5facd32b39c7de8cc3"
+    },
+    {
+      "workload": "grit_ref_medium",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 1,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": false,
+        "area_v050_deg2": 5.832932975266869e-07,
+        "area_rc1_deg2": 5.832932975266869e-07,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "row_counts_v050": {
+          "layer_0": 1,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 0,
+          "layer_4": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 1,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 0,
+          "layer_4": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 126976,
+        "gpkg_bytes_rc1": 126976
+      },
+      "outlet_cell_match": true,
+      "rasters": {
+        "shape": [
+          2893,
+          2072
+        ],
+        "direction_equal": true,
+        "direction_valid_equal": true,
+        "accumulation_equal": true,
+        "accumulation_valid_equal": true,
+        "mask_equal": true,
+        "geotiffs_v050": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ],
+        "geotiffs_rc1": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ]
+      },
+      "subbasin_ids_sha256": "b0cff6cb2864db3167571941845f441c9739c688f4c48e1d7d417a47a13093c9"
+    },
+    {
+      "workload": "grit_ref_small",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 3,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": false,
+        "equals_exact_1e12": false,
+        "area_v050_deg2": 0.03105973905053181,
+        "area_rc1_deg2": 0.031059739050592023,
+        "sym_diff_deg2": 8.30531417404056e-14,
+        "relative_sym_diff": 2.673980666904287e-12,
+        "hausdorff_deg": 2.4931156090622832e-11
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "row_counts_v050": {
+          "layer_0": 3,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 25,
+          "layer_4": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 3,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 25,
+          "layer_4": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 606208,
+        "gpkg_bytes_rc1": 307200
+      },
+      "outlet_cell_match": true,
+      "rasters": {
+        "shape": [
+          532,
+          894
+        ],
+        "direction_equal": true,
+        "direction_valid_equal": true,
+        "accumulation_equal": true,
+        "accumulation_valid_equal": true,
+        "mask_equal": true,
+        "geotiffs_v050": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ],
+        "geotiffs_rc1": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ]
+      },
+      "subbasin_ids_sha256": "f1e2f6d660e6a52f5b16c30d6199fd61b71006ec2270bdad9c864415ddb04b08"
+    },
+    {
+      "workload": "grit_vec_large",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 4816,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": true,
+        "area_v050_deg2": 4.246865484090834,
+        "area_rc1_deg2": 4.246865484090834,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "row_counts_v050": {
+          "layer_0": 4816,
+          "layer_1": 1,
+          "layer_2": 4818,
+          "layer_3": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 4816,
+          "layer_1": 1,
+          "layer_2": 4818,
+          "layer_3": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 104153088,
+        "gpkg_bytes_rc1": 28278784
+      },
+      "subbasin_ids_sha256": "26d49d84bb21343c0378b8c3f19567937249e2e8b31627e93aa00515e4cb27f4"
+    },
+    {
+      "workload": "grit_vec_medium",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 424,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": true,
+        "area_v050_deg2": 4.2468654840908115,
+        "area_rc1_deg2": 4.2468654840908115,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "row_counts_v050": {
+          "layer_0": 424,
+          "layer_1": 1,
+          "layer_2": 4818,
+          "layer_3": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 424,
+          "layer_1": 1,
+          "layer_2": 4818,
+          "layer_3": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 74260480,
+        "gpkg_bytes_rc1": 15200256
+      },
+      "subbasin_ids_sha256": "d3378f6b8b9986bacfc0cf7c56ec61eeb734fdafd7d0cf5facd32b39c7de8cc3"
+    },
+    {
+      "workload": "grit_vec_small",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 25,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": true,
+        "area_v050_deg2": 0.031128437138819867,
+        "area_rc1_deg2": 0.031128437138819867,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "row_counts_v050": {
+          "layer_0": 25,
+          "layer_1": 1,
+          "layer_2": 25,
+          "layer_3": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 25,
+          "layer_1": 1,
+          "layer_2": 25,
+          "layer_3": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 684032,
+        "gpkg_bytes_rc1": 315392
+      },
+      "subbasin_ids_sha256": "f1ae68b2d7c593552ab8b746566792bbc511ac32413d57ff51e8febe8567ff86"
+    },
+    {
+      "workload": "merit_ref_small",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 19,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": false,
+        "area_v050_deg2": 0.09627430555554237,
+        "area_rc1_deg2": 0.09627430555554259,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4"
+        ],
+        "row_counts_v050": {
+          "layer_0": 19,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 19,
+          "layer_4": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 19,
+          "layer_1": 1,
+          "layer_2": 1,
+          "layer_3": 19,
+          "layer_4": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 634880,
+        "gpkg_bytes_rc1": 491520
+      },
+      "outlet_cell_match": true,
+      "rasters": {
+        "shape": [
+          431,
+          697
+        ],
+        "direction_equal": true,
+        "direction_valid_equal": true,
+        "accumulation_equal": true,
+        "accumulation_valid_equal": true,
+        "mask_equal": true,
+        "geotiffs_v050": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ],
+        "geotiffs_rc1": [
+          "raster_0.tif",
+          "raster_1.tif"
+        ]
+      },
+      "subbasin_ids_sha256": "858fa08f187e29f74cea3bdddbb4f2b885f85974f7ed39a039ffbd7ba9ed0a36"
+    },
+    {
+      "workload": "tdx_alpine_medium",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 123,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 9.401711840361055e-11,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": true,
+        "area_v050_deg2": 0.09570085185186133,
+        "area_rc1_deg2": 0.09570085185186133,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "row_counts_v050": {
+          "layer_0": 123,
+          "layer_1": 1,
+          "layer_2": 123,
+          "layer_3": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 123,
+          "layer_1": 1,
+          "layer_2": 123,
+          "layer_3": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 6483968,
+        "gpkg_bytes_rc1": 5296128
+      },
+      "subbasin_ids_sha256": "b2ecb87913e1aab4a7fae63cb58e446031b391c874df52048b03a2bddaf9f20d"
+    },
+    {
+      "workload": "tdx_hillslope",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 25,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": true,
+        "area_v050_deg2": 0.03115166415760347,
+        "area_rc1_deg2": 0.03115166415760347,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": true,
+      "river_geometries_match": true,
+      "node_ids_match": true,
+      "relationship_rows_match": true,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "row_counts_v050": {
+          "layer_0": 25,
+          "layer_1": 1,
+          "layer_2": 25,
+          "layer_3": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 25,
+          "layer_1": 1,
+          "layer_2": 25,
+          "layer_3": 1
+        },
+        "river_connections_match": true,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 1462272,
+        "gpkg_bytes_rc1": 1224704
+      },
+      "subbasin_ids_sha256": "c2eecaabb10eb2933fbaf59b084d58e6de357422dd93773add11b2026a914488"
+    },
+    {
+      "workload": "tdx_mainstem_large",
+      "subbasin_ids_exact_order": true,
+      "subbasin_ids_same_set": true,
+      "subbasin_count": 4026,
+      "subbasin_attributes_match": true,
+      "snap_delta_m": 0.0,
+      "coverage_exact_match": true,
+      "geometry": {
+        "valid_v050": true,
+        "valid_rc1": true,
+        "equals": true,
+        "equals_exact_1e12": true,
+        "area_v050_deg2": 4.207194791481644,
+        "area_rc1_deg2": 4.207194791481644,
+        "sym_diff_deg2": 0.0,
+        "relative_sym_diff": 0.0,
+        "hausdorff_deg": 0.0
+      },
+      "river_ids_match": false,
+      "river_geometries_match": false,
+      "node_ids_match": true,
+      "relationship_rows_match": false,
+      "qgis": {
+        "qgz_present": true,
+        "feature_layers_v050": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "feature_layers_rc1": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3"
+        ],
+        "row_counts_v050": {
+          "layer_0": 4026,
+          "layer_1": 1,
+          "layer_2": 4027,
+          "layer_3": 1
+        },
+        "row_counts_rc1": {
+          "layer_0": 4026,
+          "layer_1": 1,
+          "layer_2": 4028,
+          "layer_3": 1
+        },
+        "river_connections_match": false,
+        "result_metadata_coverage_match": true,
+        "layer0_source_arrow_id_order_match": true,
+        "gpkg_bytes_v050": 224481280,
+        "gpkg_bytes_rc1": 184131584
+      },
+      "subbasin_ids_sha256": "668f5d9f6a60b4023ea225060fd94496855d3235a820d3df447dfe590fb9adbd"
+    }
+  ]
+}

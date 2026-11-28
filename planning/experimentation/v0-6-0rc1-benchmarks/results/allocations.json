@@ -1,0 +1,1584 @@
+{
+  "workloads": {
+    "tdx_hillslope": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "tdx_hillslope",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.0015982920303940773,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 2.413771666120738,
+        "stages_s": {
+          "select_nearby_rivers": 0.380191832780838,
+          "snap": 0.3509547500871122,
+          "delineate": 1.555402458179742,
+          "select_watershed_rivers": 0.032361207995563745,
+          "qgis_export": 0.09326312504708767
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 26908446
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 53525560
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 6048815
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 25,
+        "rivers_count": 25,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 1462272,
+          "source_arrow_rows": 51,
+          "source_arrow_payload_bytes": 703680,
+          "source_arrow_kinds": {
+            "feature:*": 50,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 86482821
+        },
+        "tracemalloc_current_bytes": 348735,
+        "tracemalloc_peak_bytes": 136834298,
+        "tracemalloc_peak_mib": 130.5,
+        "peak_rss_bytes": 1158529024,
+        "peak_rss_mib": 1104.86,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 74174464,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 74174464
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "tdx_hillslope",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.0019153337925672531,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 1.9462605426087976,
+        "stages_s": {
+          "select_nearby_rivers": 0.42815058398991823,
+          "snap": 0.050106499809771776,
+          "delineate": 1.4272162918932736,
+          "select_watershed_rivers": 0.016625875141471624,
+          "qgis_export": 0.022245957981795073
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 23600318
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 50957996
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 2534243
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 25,
+        "rivers_count": 25,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 1224704,
+          "source_arrow_rows": 3,
+          "source_arrow_payload_bytes": 504632,
+          "source_arrow_kinds": {
+            "features": 2,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 77092557
+        },
+        "tracemalloc_current_bytes": 3151405,
+        "tracemalloc_peak_bytes": 135210801,
+        "tracemalloc_peak_mib": 128.95,
+        "peak_rss_bytes": 1138442240,
+        "peak_rss_mib": 1085.7,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 72871936,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 72871936
+        }
+      }
+    },
+    "tdx_alpine_medium": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "tdx_alpine_medium",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.0014202920719981194,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 3.8143766266293824,
+        "stages_s": {
+          "select_nearby_rivers": 0.37638745782896876,
+          "snap": 0.729248917195946,
+          "delineate": 2.1624652920290828,
+          "select_watershed_rivers": 0.12731025042012334,
+          "qgis_export": 0.4175444170832634
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 26339634
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 64938915
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 13455563
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 123,
+        "rivers_count": 123,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 6483968,
+          "source_arrow_rows": 247,
+          "source_arrow_payload_bytes": 3443448,
+          "source_arrow_kinds": {
+            "feature:*": 246,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 104734112
+        },
+        "tracemalloc_current_bytes": 408265,
+        "tracemalloc_peak_bytes": 136536378,
+        "tracemalloc_peak_mib": 130.21,
+        "peak_rss_bytes": 1209122816,
+        "peak_rss_mib": 1153.11,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 83632128,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 83632128
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "tdx_alpine_medium",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.0020272498950362206,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 2.3001158335246146,
+        "stages_s": {
+          "select_nearby_rivers": 0.45973987504839897,
+          "snap": 0.07859933422878385,
+          "delineate": 1.6598580409772694,
+          "select_watershed_rivers": 0.05378429125994444,
+          "qgis_export": 0.046107042115181684
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 23334489
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 54565810
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 8070629
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 123,
+        "rivers_count": 123,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 5296128,
+          "source_arrow_rows": 3,
+          "source_arrow_payload_bytes": 2426960,
+          "source_arrow_kinds": {
+            "features": 2,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 85970928
+        },
+        "tracemalloc_current_bytes": 3252777,
+        "tracemalloc_peak_bytes": 135365656,
+        "tracemalloc_peak_mib": 129.09,
+        "peak_rss_bytes": 1179435008,
+        "peak_rss_mib": 1124.8,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 82161664,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 82161664
+        }
+      }
+    },
+    "tdx_mainstem_large": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "tdx_mainstem_large",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.0016697500832378864,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 49.251126502174884,
+        "stages_s": {
+          "select_nearby_rivers": 0.4145072498358786,
+          "snap": 0.764300209004432,
+          "delineate": 13.793914459180087,
+          "select_watershed_rivers": 19.930802708957344,
+          "qgis_export": 14.345932125113904
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 31296832
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 318053449
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 44768066
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 4026,
+        "rivers_count": 4027,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 224481280,
+          "source_arrow_rows": 8054,
+          "source_arrow_payload_bytes": 122025368,
+          "source_arrow_kinds": {
+            "feature:*": 8053,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 394118347
+        },
+        "tracemalloc_current_bytes": 2566992,
+        "tracemalloc_peak_bytes": 136845756,
+        "tracemalloc_peak_mib": 130.51,
+        "peak_rss_bytes": 2126856192,
+        "peak_rss_mib": 2028.33,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 142508032,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 142508032
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "tdx_mainstem_large",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.002446542028337717,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 15.50926150009036,
+        "stages_s": {
+          "select_nearby_rivers": 0.47661008313298225,
+          "snap": 0.049222541972994804,
+          "delineate": 13.291232875082642,
+          "select_watershed_rivers": 0.43791541596874595,
+          "qgis_export": 1.251834041904658
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 25964837
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 95005623
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 24244726
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 4026,
+        "rivers_count": 4028,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 184131584,
+          "source_arrow_rows": 13,
+          "source_arrow_payload_bytes": 88448808,
+          "source_arrow_kinds": {
+            "features": 12,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 145215186
+        },
+        "tracemalloc_current_bytes": 5594550,
+        "tracemalloc_peak_bytes": 177296764,
+        "tracemalloc_peak_mib": 169.08,
+        "peak_rss_bytes": 2338357248,
+        "peak_rss_mib": 2230.03,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 139173888,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 139173888
+        }
+      }
+    },
+    "grit_vec_small": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "grit_vec_small",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.001684542279690504,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 0.7850751671940088,
+        "stages_s": {
+          "select_nearby_rivers": 0.23814945900812745,
+          "snap": 0.02851683320477605,
+          "delineate": 0.32580379070714116,
+          "select_watershed_rivers": 0.03569841664284468,
+          "qgis_export": 0.15522212535142899
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 32524359
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 25961581
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 11608113
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 25,
+        "rivers_count": 25,
+        "nodes_count": 26,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 684032,
+          "source_arrow_rows": 78,
+          "source_arrow_payload_bytes": 413672,
+          "source_arrow_kinds": {
+            "feature:*": 50,
+            "node": 26,
+            "node_relationships": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 70094053
+        },
+        "tracemalloc_current_bytes": 366593,
+        "tracemalloc_peak_bytes": 37004106,
+        "tracemalloc_peak_mib": 35.29,
+        "peak_rss_bytes": 557334528,
+        "peak_rss_mib": 531.52,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 48369664,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 48369664
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "grit_vec_small",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.002546125091612339,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 0.6481904583051801,
+        "stages_s": {
+          "select_nearby_rivers": 0.2474422501400113,
+          "snap": 0.0046235001645982265,
+          "delineate": 0.34868875006213784,
+          "select_watershed_rivers": 0.01955645764246583,
+          "qgis_export": 0.025333375204354525
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 27611828
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 22133676
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 3519129
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 25,
+        "rivers_count": 25,
+        "nodes_count": 26,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 315392,
+          "source_arrow_rows": 5,
+          "source_arrow_payload_bytes": 95760,
+          "source_arrow_kinds": {
+            "features": 2,
+            "node_relationships": 1,
+            "nodes": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 53264633
+        },
+        "tracemalloc_current_bytes": 2273623,
+        "tracemalloc_peak_bytes": 41137507,
+        "tracemalloc_peak_mib": 39.23,
+        "peak_rss_bytes": 540819456,
+        "peak_rss_mib": 515.77,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 45850624,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 45850624
+        }
+      }
+    },
+    "grit_vec_medium": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "grit_vec_medium",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.001707583200186491,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 25.123841291759163,
+        "stages_s": {
+          "select_nearby_rivers": 0.24201400019228458,
+          "snap": 0.043994166888296604,
+          "delineate": 0.6150625413283706,
+          "select_watershed_rivers": 2.6086719580926,
+          "qgis_export": 21.612391042057425
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 35017843
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 55278999
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 55838402
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 424,
+        "rivers_count": 4818,
+        "nodes_count": 4809,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 74260480,
+          "source_arrow_rows": 10053,
+          "source_arrow_payload_bytes": 57606744,
+          "source_arrow_kinds": {
+            "feature:*": 5242,
+            "node": 4809,
+            "node_relationships": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 146135244
+        },
+        "tracemalloc_current_bytes": 2461189,
+        "tracemalloc_peak_bytes": 37005861,
+        "tracemalloc_peak_mib": 35.29,
+        "peak_rss_bytes": 640892928,
+        "peak_rss_mib": 611.2,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 89186304,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 89186304
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "grit_vec_medium",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.0024672080762684345,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 2.3118305010721087,
+        "stages_s": {
+          "select_nearby_rivers": 0.2544667082838714,
+          "snap": 0.00875741709023714,
+          "delineate": 0.586864750366658,
+          "select_watershed_rivers": 0.41872566705569625,
+          "qgis_export": 1.0405487501993775
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 30105312
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 33283994
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 27956447
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 424,
+        "rivers_count": 4818,
+        "nodes_count": 4809,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 15200256,
+          "source_arrow_rows": 5,
+          "source_arrow_payload_bytes": 7897120,
+          "source_arrow_kinds": {
+            "features": 2,
+            "node_relationships": 1,
+            "nodes": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 91345753
+        },
+        "tracemalloc_current_bytes": 4257073,
+        "tracemalloc_peak_bytes": 56676485,
+        "tracemalloc_peak_mib": 54.05,
+        "peak_rss_bytes": 671203328,
+        "peak_rss_mib": 640.11,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 83156992,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 83156992
+        }
+      }
+    },
+    "grit_vec_large": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "grit_vec_large",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.0043593342415988445,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 45.27839341852814,
+        "stages_s": {
+          "select_nearby_rivers": 0.3444509170949459,
+          "snap": 0.051993291825056076,
+          "delineate": 3.1386260837316513,
+          "select_watershed_rivers": 3.7758797919377685,
+          "qgis_export": 37.96308399969712
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 35017843
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 374635457
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 55838402
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 4816,
+        "rivers_count": 4818,
+        "nodes_count": 4809,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 104153088,
+          "source_arrow_rows": 14445,
+          "source_arrow_payload_bytes": 76915920,
+          "source_arrow_kinds": {
+            "feature:*": 9634,
+            "node": 4809,
+            "node_relationships": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 465491702
+        },
+        "tracemalloc_current_bytes": 5690761,
+        "tracemalloc_peak_bytes": 37006498,
+        "tracemalloc_peak_mib": 35.29,
+        "peak_rss_bytes": 711098368,
+        "peak_rss_mib": 678.16,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 96272384,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 96272384
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "grit_vec_large",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.0026303338818252087,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 3.5545015423558652,
+        "stages_s": {
+          "select_nearby_rivers": 0.251264541875571,
+          "snap": 0.008695249911397696,
+          "delineate": 1.43688058340922,
+          "select_watershed_rivers": 0.4234841661527753,
+          "qgis_export": 1.431546667125076
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 30105312
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 38507882
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 27956447
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 4816,
+        "rivers_count": 4818,
+        "nodes_count": 4809,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 28278784,
+          "source_arrow_rows": 6,
+          "source_arrow_payload_bytes": 13707456,
+          "source_arrow_kinds": {
+            "features": 3,
+            "node_relationships": 1,
+            "nodes": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 96569641
+        },
+        "tracemalloc_current_bytes": 5427571,
+        "tracemalloc_peak_bytes": 68595720,
+        "tracemalloc_peak_mib": 65.42,
+        "peak_rss_bytes": 753074176,
+        "peak_rss_mib": 718.19,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 90214400,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 90214400
+        }
+      }
+    },
+    "grit_ref_small": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "grit_ref_small",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.0016717920079827309,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 3.518986376468092,
+        "stages_s": {
+          "select_nearby_rivers": 0.23535866709426045,
+          "snap": 0.027670500334352255,
+          "delineate": 3.0298132081516087,
+          "select_watershed_rivers": 0.03397020883858204,
+          "qgis_export": 0.19050200004130602
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 32524359
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 23695693
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 11608113
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 3,
+        "rivers_count": 25,
+        "nodes_count": 26,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 606208,
+          "source_arrow_rows": 56,
+          "source_arrow_payload_bytes": 311672,
+          "source_arrow_kinds": {
+            "feature:*": 28,
+            "node": 26,
+            "node_relationships": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 67828165
+        },
+        "tracemalloc_current_bytes": 5836064,
+        "tracemalloc_peak_bytes": 37004095,
+        "tracemalloc_peak_mib": 35.29,
+        "peak_rss_bytes": 582303744,
+        "peak_rss_mib": 555.33,
+        "cache_disk": {
+          "db_count": 2,
+          "main_db_bytes": 48902144,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 48902144
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "grit_ref_small",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.002514792140573263,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 0.8364901677705348,
+        "stages_s": {
+          "select_nearby_rivers": 0.2447570003569126,
+          "snap": 0.004558875225484371,
+          "delineate": 0.48092266684398055,
+          "select_watershed_rivers": 0.019337375182658434,
+          "qgis_export": 0.08439945802092552
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 27611828
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 23527040
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 3519129
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 3,
+        "rivers_count": 25,
+        "nodes_count": 26,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 307200,
+          "source_arrow_rows": 5,
+          "source_arrow_payload_bytes": 60032,
+          "source_arrow_kinds": {
+            "features": 2,
+            "node_relationships": 1,
+            "nodes": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 54657997
+        },
+        "tracemalloc_current_bytes": 7760919,
+        "tracemalloc_peak_bytes": 41137736,
+        "tracemalloc_peak_mib": 39.23,
+        "peak_rss_bytes": 575275008,
+        "peak_rss_mib": 548.62,
+        "cache_disk": {
+          "db_count": 2,
+          "main_db_bytes": 46424064,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 46424064
+        }
+      }
+    },
+    "grit_ref_medium": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "grit_ref_medium",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.0017623333260416985,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 1.4066133755259216,
+        "stages_s": {
+          "select_nearby_rivers": 0.0,
+          "snap": 0.0,
+          "delineate": 0.5330723747611046,
+          "select_watershed_rivers": 0.1699258340522647,
+          "qgis_export": 0.7018528333865106
+        },
+        "stage_stats": {
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 39529603
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 11810055
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 1,
+        "rivers_count": 0,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 126976,
+          "source_arrow_rows": 2,
+          "source_arrow_payload_bytes": 13624,
+          "source_arrow_kinds": {
+            "feature:*": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 51339658
+        },
+        "tracemalloc_current_bytes": 55483091,
+        "tracemalloc_peak_bytes": 138146080,
+        "tracemalloc_peak_mib": 131.75,
+        "peak_rss_bytes": 748486656,
+        "peak_rss_mib": 713.81,
+        "cache_disk": {
+          "db_count": 2,
+          "main_db_bytes": 44830720,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 44830720
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "grit_ref_medium",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.002524334006011486,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 1.3902207100763917,
+        "stages_s": {
+          "select_nearby_rivers": 0.0,
+          "snap": 0.0,
+          "delineate": 0.5066864588297904,
+          "select_watershed_rivers": 0.19475312530994415,
+          "qgis_export": 0.6862567919306457
+        },
+        "stage_stats": {
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 37446775
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 11810055
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 1,
+        "rivers_count": 0,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 126976,
+          "source_arrow_rows": 2,
+          "source_arrow_payload_bytes": 13624,
+          "source_arrow_kinds": {
+            "features": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 49256830
+        },
+        "tracemalloc_current_bytes": 56892210,
+        "tracemalloc_peak_bytes": 117977979,
+        "tracemalloc_peak_mib": 112.51,
+        "peak_rss_bytes": 710639616,
+        "peak_rss_mib": 677.72,
+        "cache_disk": {
+          "db_count": 2,
+          "main_db_bytes": 44675072,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 44675072
+        }
+      }
+    },
+    "grit_ref_large": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "grit_ref_large",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.0021057501435279846,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 477.21630495833233,
+        "stages_s": {
+          "select_nearby_rivers": 0.2443081671372056,
+          "snap": 0.013310458045452833,
+          "delineate": 435.7404887499288,
+          "select_watershed_rivers": 10.989476915914565,
+          "qgis_export": 30.226614917162806
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 31735155
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 147098828
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 55838402
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 424,
+        "rivers_count": 4816,
+        "nodes_count": 4807,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 75644928,
+          "source_arrow_rows": 10049,
+          "source_arrow_payload_bytes": 57584472,
+          "source_arrow_kinds": {
+            "feature:*": 5240,
+            "node": 4807,
+            "node_relationships": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 234672385
+        },
+        "tracemalloc_current_bytes": 615989474,
+        "tracemalloc_peak_bytes": 1507770569,
+        "tracemalloc_peak_mib": 1437.92,
+        "peak_rss_bytes": 3032039424,
+        "peak_rss_mib": 2891.58,
+        "cache_disk": {
+          "db_count": 2,
+          "main_db_bytes": 181977088,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 181977088
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "grit_ref_large",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.004298999905586243,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 14.015630917157978,
+        "stages_s": {
+          "select_nearby_rivers": 0.24936929205432534,
+          "snap": 0.001845584250986576,
+          "delineate": 4.317761207930744,
+          "select_watershed_rivers": 0.4317078748717904,
+          "qgis_export": 9.010647958144546
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 26822624
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 125103823
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 31239135
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 424,
+        "rivers_count": 4816,
+        "nodes_count": 4807,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 16592896,
+          "source_arrow_rows": 5,
+          "source_arrow_payload_bytes": 7894976,
+          "source_arrow_kinds": {
+            "features": 2,
+            "node_relationships": 1,
+            "nodes": 1,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 183165582
+        },
+        "tracemalloc_current_bytes": 617809316,
+        "tracemalloc_peak_bytes": 1279941475,
+        "tracemalloc_peak_mib": 1220.65,
+        "peak_rss_bytes": 2639314944,
+        "peak_rss_mib": 2517.05,
+        "cache_disk": {
+          "db_count": 2,
+          "main_db_bytes": 175960064,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 175960064
+        }
+      }
+    },
+    "merit_ref_small": {
+      "v0.5.0": {
+        "status": "passed",
+        "workload": "merit_ref_small",
+        "mode": "alloc",
+        "package_version": "0.5.0",
+        "open_s": 0.001527958083897829,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 1.7464252496138215,
+        "stages_s": {
+          "select_nearby_rivers": 0.055753333028405905,
+          "snap": 0.058563750237226486,
+          "delineate": 1.4754506251774728,
+          "select_watershed_rivers": 0.04626737488433719,
+          "qgis_export": 0.10886220820248127
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 6092687
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 12926937
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 7416385
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 19,
+        "rivers_count": 19,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 634880,
+          "source_arrow_rows": 39,
+          "source_arrow_payload_bytes": 285592,
+          "source_arrow_kinds": {
+            "feature:*": 38,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 26436009
+        },
+        "tracemalloc_current_bytes": 4118475,
+        "tracemalloc_peak_bytes": 11906839,
+        "tracemalloc_peak_mib": 11.36,
+        "peak_rss_bytes": 309739520,
+        "peak_rss_mib": 295.39,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 16945152,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 16945152
+        }
+      },
+      "0.6.0rc1": {
+        "status": "passed",
+        "workload": "merit_ref_small",
+        "mode": "alloc",
+        "package_version": "0.6.0rc1",
+        "open_s": 0.0033246250823140144,
+        "open_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 0
+        },
+        "total_s": 0.4091072930023074,
+        "stages_s": {
+          "select_nearby_rivers": 0.053814958315342665,
+          "snap": 0.013351375237107277,
+          "delineate": 0.26090087508782744,
+          "select_watershed_rivers": 0.024638417176902294,
+          "qgis_export": 0.05307704210281372
+        },
+        "stage_stats": {
+          "select_nearby_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 3702021
+          },
+          "snap": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          },
+          "delineate": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 11862082
+          },
+          "select_watershed_rivers": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 3024713
+          },
+          "qgis_export": {
+            "requests": 0,
+            "transferred_bytes": 0,
+            "cache_hit_bytes": 0
+          }
+        },
+        "subbasins_count": 19,
+        "rivers_count": 19,
+        "nodes_count": 0,
+        "coverage_status": "complete",
+        "gpkg": {
+          "vectors_gpkg_bytes": 491520,
+          "source_arrow_rows": 3,
+          "source_arrow_payload_bytes": 160432,
+          "source_arrow_kinds": {
+            "features": 2,
+            "relationships": 1
+          }
+        },
+        "cumulative_stats": {
+          "requests": 0,
+          "transferred_bytes": 0,
+          "cache_hit_bytes": 18588816
+        },
+        "tracemalloc_current_bytes": 4376627,
+        "tracemalloc_peak_bytes": 11479580,
+        "tracemalloc_peak_mib": 10.95,
+        "peak_rss_bytes": 308543488,
+        "peak_rss_mib": 294.25,
+        "cache_disk": {
+          "db_count": 1,
+          "main_db_bytes": 15618048,
+          "wal_bytes": 0,
+          "shm_bytes": 0,
+          "other_bytes": 0,
+          "total_bytes": 15618048
+        }
+      }
+    }
+  }
+}
