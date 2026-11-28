@@ -8,6 +8,7 @@ import cProfile
 import hashlib
 import json
 import pstats
+import re
 import resource
 import shutil
 import sqlite3
@@ -90,13 +91,45 @@ def gpkg_metrics(bundle_dir: Path) -> dict[str, Any]:
     with sqlite3.connect(gpkg) as db:
         arrow_rows = db.execute("SELECT COUNT(*) FROM source_arrow").fetchone()[0]
         arrow_bytes = db.execute("SELECT COALESCE(SUM(LENGTH(payload)), 0) FROM source_arrow").fetchone()[0]
-        kinds = dict(db.execute("SELECT kind, COUNT(*) FROM source_arrow GROUP BY kind ORDER BY kind"))
+        kinds = dict(
+            db.execute(
+                """
+                SELECT CASE WHEN kind LIKE 'feature:%' THEN 'feature:*' ELSE kind END AS kind_group, COUNT(*)
+                FROM source_arrow
+                GROUP BY kind_group
+                ORDER BY kind_group
+                """
+            )
+        )
     return {
         "vectors_gpkg_bytes": gpkg.stat().st_size,
         "source_arrow_rows": arrow_rows,
         "source_arrow_payload_bytes": arrow_bytes,
         "source_arrow_kinds": kinds,
     }
+
+
+def _normalize_profile_path(filename: str) -> str:
+    """Normalize local checkout, venv, and stdlib file paths for portable artifacts."""
+    if not filename or filename.startswith(("~", "<")):
+        return filename
+    normalized = filename.replace("\\", "/")
+    repo_root = str(Path(__file__).resolve().parents[3]).replace("\\", "/")
+    if normalized.startswith(repo_root + "/"):
+        rel = normalized[len(repo_root) + 1 :]
+        if "/site-packages/" in rel:
+            return "site-packages/" + rel.split("/site-packages/", 1)[1]
+        return rel
+    if "/site-packages/" in normalized:
+        return "site-packages/" + normalized.split("/site-packages/", 1)[1]
+    for marker in ("/src/", "/planning/", "/tests/", "/scripts/"):
+        if marker in normalized:
+            return marker.lstrip("/") + normalized.split(marker, 1)[1]
+
+    m = re.search(r"/lib/python\d+\.\d+/(.+)$", normalized)
+    if m:
+        return "stdlib/" + m.group(1)
+    return Path(normalized).name
 
 
 def run_single_workflow(
@@ -478,7 +511,7 @@ def main() -> None:
             filename, lineno, funcname = func_key
             top_funcs.append(
                 {
-                    "file": filename,
+                    "file": _normalize_profile_path(filename),
                     "line": lineno,
                     "func": funcname,
                     "ncalls": stat[1],
